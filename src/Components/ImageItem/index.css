@@ -1,0 +1,23 @@
+.thumbnail-list-item {
+  width: 25%;
+}
+.thumbnail-image {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 3px;
+}
+.img-button {
+  border: none;
+  background-color: transparent;
+  outline: none;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .thumbnail-list-item {
+    width: 20%;
+  }
+  .thumbnail-image {
+    margin-bottom: 5px;
+  }
+}
